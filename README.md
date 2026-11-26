@@ -1,3 +1,11 @@
+<!-- unleashedapi -->
+<p align="center">
+  <a href="https://unleashedapi.com/?utm_source=github&utm_medium=readme&utm_campaign=stonedmodder&utm_content=PS5-SystemStateManager">
+    <img src="https://raw.githubusercontent.com/StonedModder/unleashedapi/main/assets/banner.png" alt="UnleashedAPI — uncensored OpenAI-compatible AI API. Free to start." width="100%">
+  </a><br>
+  Drop-in OpenAI-compatible endpoint. <a href="https://unleashedapi.com/?utm_source=github&utm_medium=readme&utm_campaign=stonedmodder&utm_content=PS5-SystemStateManager"><strong>UnleashedAPI</strong></a> — uncensored models, free to start.
+</p>
+
 # SystemStateManager - PS5 system state control library
 
 > Drop-in PS5 payload helper library and TCP test server for reboot, shutdown, rest mode, and disc ejection on jailbroken PS5 systems.
